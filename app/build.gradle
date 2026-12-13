@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' version '8.5.2' }
+
+android {
+    namespace 'com.ashikh.ramadan'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.ashikh.ramadan"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+}
+
+dependencies {
+    implementation 'com.batoulapps.adhan:adhan:1.2.1'
+}
